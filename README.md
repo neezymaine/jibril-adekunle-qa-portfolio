@@ -32,6 +32,29 @@ A Selenium WebDriver automation project built with Java, Maven and TestNG. The s
 
 [View the Selenium project](./selenium-java-risevest)
 
+### Admin Portal End-to-End Automation
+
+A Playwright JavaScript project covering authentication and team-member invitation workflows. It uses a page-object pattern, environment-based configuration, and sequential execution to keep tests isolated when they share a test account.
+
+**Technology stack**
+
+- JavaScript
+- Playwright Test
+- Page Object Model
+- Google Chrome
+
+**Testing focus**
+
+- Successful and unsuccessful login scenarios
+- Required-field and invalid-input validation
+- Team-member invitations and role assignment
+- Duplicate invitation handling
+- Retry configuration and test isolation
+
+The application URL and test credentials are intentionally provided through environment variables and are not stored in the repository.
+
+[View the Playwright project](./playwright-admin-portal)
+
 ## 🛠️ QA & Automation Skills
 
 ### Test Automation
@@ -99,7 +122,6 @@ My approach to QA automation focuses on:
 
 Additional projects will be added to demonstrate:
 
-- Playwright end-to-end automation
 - API automation
 - Performance and load testing
 - CI/CD test execution
