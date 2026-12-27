@@ -34,3 +34,8 @@ Thumbs.db
 surefire-reports/
 test-output/
 reports/
+
+# Local environment variables and secrets
+.env
+.env.*
+!.env.example
