@@ -1,10 +1,10 @@
 # Jibril Adekunle | Senior QA Automation Engineer
 
-**Software Quality Assurance · Test Automation · Web & API Testing · Performance Testing**
+**Software Quality Assurance · Test Automation · Web Automation · Performance Testing**
 
-I am a Senior QA Engineer with **7+ years of experience** helping teams deliver reliable software through thoughtful testing, practical automation, and continuous quality improvement. My experience spans functional and regression testing, web automation, API testing, and performance testing.
+I am a Senior QA Engineer with **7+ years of experience** supporting the delivery of reliable software through structured manual testing, test automation, and continuous quality improvement. My experience includes functional, regression, end-to-end, web application, and performance testing.
 
-I build maintainable automated tests, investigate defects, validate critical user journeys, and work closely with development and product teams throughout the software delivery lifecycle.
+I focus on understanding business workflows, identifying risk, designing clear test scenarios, automating repeatable checks, and communicating defects with actionable evidence.
 
 ---
 
@@ -22,7 +22,7 @@ A Java-based Selenium WebDriver project using TestNG and Maven to automate key w
 - Viewing investment plans
 - Wallet navigation and balance visibility controls
 - Reusable test setup and externalized locator/configuration management
-- TestNG suite execution and reporting
+- TestNG suite execution and reporting configuration
 
 [Explore the Selenium project](./selenium-java-risevest)
 
@@ -30,7 +30,7 @@ A Java-based Selenium WebDriver project using TestNG and Maven to automate key w
 
 A JavaScript and Playwright project using the Page Object Model (POM) to automate authentication and team-member management workflows.
 
-**Technology:** JavaScript, Playwright Test, Page Object Model, Google Chrome
+**Technology:** JavaScript, Playwright Test, Page Object Model
 
 **Coverage includes:**
 - Successful and unsuccessful login scenarios
@@ -46,15 +46,15 @@ A JavaScript and Playwright project using the Page Object Model (POM) to automat
 
 ### 3. Login API — k6 Performance Testing
 
-A k6 project that evaluates the performance of an API login endpoint using configurable load, response checks, and performance thresholds. It also supports execution through Grafana Cloud k6.
+A k6 project that evaluates the performance of an API login endpoint under a configured load profile. This project demonstrates **API performance/load testing**; it is not presented as a full functional API automation framework.
 
-**Technology:** k6, JavaScript, Grafana Cloud
+**Technology:** k6, JavaScript, Grafana Cloud k6
 
 **Testing focus:**
 - Constant-arrival-rate load scenario
 - Configurable test environment and credentials
-- HTTP response and response-time checks
-- Failure-rate and latency thresholds
+- HTTP response checks
+- Failure-rate and response-time thresholds
 - Local and Grafana Cloud execution
 
 [Explore the k6 project](./k6-login-load-testing)
@@ -63,55 +63,38 @@ A k6 project that evaluates the performance of an API login endpoint using confi
 
 ## Technical Skills
 
-### Test Automation
+### Demonstrated in This Portfolio
 - Selenium WebDriver
 - Playwright
-- Cypress
-- Appium
+- k6 performance testing
+- Java and JavaScript
+- TestNG and Maven
 - Page Object Model (POM)
-- TestNG
-
-### API & Backend Testing
-- Supertest
-- Postman
-- REST API testing
-- API test design and validation
-
-### Performance Testing
-- k6
-- Apache JMeter
 - Grafana Cloud k6
 
-### Programming & Build Tools
-- Java
-- JavaScript
-- TypeScript
-- SQL
-- Maven
-- npm
-
-### CI/CD & Collaboration
-- Jenkins
-- Bitbucket Pipelines
-- Git and GitHub
-- Docker
-- Agile/Scrum
-
-### QA & Testing Practices
-- Functional and regression testing
-- End-to-end and integration testing
-- Web and mobile application testing
+### QA Engineering Practices
+- Functional, regression, and exploratory testing
+- End-to-end and integration test design
+- Web application testing
 - Test planning and test case design
+- Positive, negative, boundary, and validation testing
 - Defect reporting, tracking, and verification
-- Exploratory and risk-based testing
+- Risk-based testing
 - Cross-browser testing
 - Performance and reliability testing
+- Agile/Scrum collaboration
+
+---
+
+## Test Evidence
+
+The repository currently provides test source code, project structure, and setup instructions. **Screenshots and fresh execution reports have not yet been added.** I will include genuine evidence from successful local test runs here as it becomes available; no test results are claimed without a recorded execution.
 
 ---
 
 ## How I Approach Quality Engineering
 
-My approach is centred on finding meaningful risks early and building confidence in every release.
+My approach is centred on identifying meaningful risks early and building confidence in every release.
 
 1. Understand requirements, acceptance criteria, and business workflows.
 2. Identify critical paths, edge cases, and potential failure points.
@@ -120,6 +103,12 @@ My approach is centred on finding meaningful risks early and building confidence
 5. Validate positive, negative, boundary, and integration scenarios.
 6. Communicate defects with clear evidence and actionable reproduction steps.
 7. Use test results to support release decisions and continuous improvement.
+
+---
+
+## CI/CD
+
+The projects currently demonstrate locally executable test automation and performance testing. **No CI/CD pipeline execution is currently presented as part of this portfolio.** I will update this section if and when a working pipeline is configured and verified.
 
 ---
 
@@ -139,9 +128,9 @@ Each project contains its own README with setup instructions, configuration deta
 
 ## About Me
 
-I am passionate about improving software quality through a balance of strong manual testing fundamentals, effective automation, and clear collaboration. I enjoy working on complex workflows, improving test coverage, and helping teams release dependable products.
+I am passionate about improving software quality through strong testing fundamentals, practical automation, and clear collaboration. I enjoy working on complex workflows, improving test coverage, and helping teams release dependable products.
 
-I am open to opportunities and collaborations in **QA Engineering, Test Automation, and Software Quality Engineering**.
+I am open to opportunities in **QA Engineering, Test Automation, and Software Quality Engineering**.
 
 ## Contact
 
