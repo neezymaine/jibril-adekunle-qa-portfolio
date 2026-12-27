@@ -117,12 +117,6 @@ A k6 project that evaluates the performance of an API login endpoint under a con
 
 ---
 
-## Test Evidence
-
-The repository currently provides test source code, project structure, and setup instructions. **Screenshots and fresh execution reports have not yet been added.** I will include genuine evidence from successful local test runs here as it becomes available; no test results are claimed without a recorded execution.
-
----
-
 ## How I Approach Quality Engineering
 
 My approach is centred on identifying meaningful risks early and building confidence in every release.
