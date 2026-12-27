@@ -1,8 +1,8 @@
 # Jibril Adekunle | Senior QA Automation Engineer
 
-**Software Quality Assurance · Test Automation · Web Automation · Performance Testing**
+**Software Quality Assurance · Test Automation · Web Automation · Mobile Automation · Performance Testing**
 
-I am a Senior QA Engineer with **7+ years of experience** supporting the delivery of reliable software through structured manual testing, test automation, and continuous quality improvement. My experience includes functional, regression, end-to-end, web application, and performance testing.
+I am a Senior QA Engineer with **7+ years of experience** supporting the delivery of reliable software through structured manual testing, test automation, and continuous quality improvement. My experience includes functional, regression, end-to-end, web, mobile, API, and performance testing.
 
 I focus on understanding business workflows, identifying risk, designing clear test scenarios, automating repeatable checks, and communicating defects with actionable evidence.
 
@@ -63,26 +63,48 @@ A k6 project that evaluates the performance of an API login endpoint under a con
 
 ## Technical Skills
 
-### Demonstrated in This Portfolio
+### Web Test Automation
 - Selenium WebDriver
 - Playwright
-- k6 performance testing
-- Java and JavaScript
-- TestNG and Maven
-- Page Object Model (POM)
+- Cypress
+
+### Mobile Test Automation
+- Appium
+- UIAutomator2
+
+### API Testing
+- Postman
+- Supertest
+- Jest
+- REST API testing
+- GraphQL testing
+
+### Performance Testing
+- k6
+- JMeter
 - Grafana Cloud k6
 
-### Additional Technical Skills
+### Programming and Test Frameworks
+- Java
+- JavaScript
+- SQL
+- TestNG
+- Maven
 
-- Cypress
-- Supertest
+### CI/CD and DevOps Tools
+- Jenkins
+- Bitbucket
+- Argo CD
 
-These are part of my technical skill set and are not currently demonstrated in the featured repository projects.
+### AI in QA and Productivity
+- AI-assisted test design and test case generation
+- Using AI tools to support test analysis, documentation, and QA workflows
+- Prompting AI tools to improve day-to-day testing productivity
 
 ### QA Engineering Practices
 - Functional, regression, and exploratory testing
-- End-to-end and integration test design
-- Web application testing
+- End-to-end, integration, and API test design
+- Web and mobile application testing
 - Test planning and test case design
 - Positive, negative, boundary, and validation testing
 - Defect reporting, tracking, and verification
@@ -90,6 +112,8 @@ These are part of my technical skill set and are not currently demonstrated in t
 - Cross-browser testing
 - Performance and reliability testing
 - Agile/Scrum collaboration
+
+*The featured projects above demonstrate selected parts of my skill set. Not every technology listed here currently has a dedicated project in this repository.*
 
 ---
 
@@ -115,7 +139,7 @@ My approach is centred on identifying meaningful risks early and building confid
 
 ## CI/CD
 
-The projects currently demonstrate locally executable test automation and performance testing. **No CI/CD pipeline execution is currently presented as part of this portfolio.** I will update this section if and when a working pipeline is configured and verified.
+I have experience with tools used in CI/CD and delivery workflows, including Jenkins, Bitbucket, and Argo CD. The projects currently demonstrate locally executable test automation and performance testing; **a working CI/CD pipeline is not currently presented in this portfolio.**
 
 ---
 
