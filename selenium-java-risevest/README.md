@@ -53,11 +53,23 @@ selenium-java-risevest/
 mvn test
 ```
 
-For the valid-login scenario, provide credentials through environment variables rather than storing them in source code:
+Authenticated tests read credentials from the `TEST_EMAIL` and `TEST_PASSWORD` environment variables. Set them in your terminal before running the suite.
 
-```bash
-TEST_EMAIL=your-test-email TEST_PASSWORD=your-test-password mvn test
+**Windows PowerShell:**
+```powershell
+$env:TEST_EMAIL = "your-test-email"
+$env:TEST_PASSWORD = "your-test-password"
+mvn test
 ```
+
+**macOS / Linux:**
+```bash
+export TEST_EMAIL="your-test-email"
+export TEST_PASSWORD="your-test-password"
+mvn test
+```
+
+Do not commit real credentials or local environment files to Git.
 
 The TestNG suite is located at `src/test/resources/TestRunner/testng.xml`.
 
