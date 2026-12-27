@@ -72,6 +72,13 @@ A k6 project that evaluates the performance of an API login endpoint under a con
 - Page Object Model (POM)
 - Grafana Cloud k6
 
+### Additional Technical Skills
+
+- Cypress
+- Supertest
+
+These are part of my technical skill set and are not currently demonstrated in the featured repository projects.
+
 ### QA Engineering Practices
 - Functional, regression, and exploratory testing
 - End-to-end and integration test design
