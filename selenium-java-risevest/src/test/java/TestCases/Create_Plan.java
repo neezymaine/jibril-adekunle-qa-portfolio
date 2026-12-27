@@ -25,8 +25,7 @@ public class Create_Plan extends BaseTest {
 
 		driver.manage().window().maximize();
 
-		driver.findElement(By.id(loc.getProperty("emailField"))).sendKeys("jibril4bi@gmail.com");
-		driver.findElement(By.id(loc.getProperty("passwordField"))).sendKeys("Eurydice007$$");
+		enterCredentials();
 
 		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(50));
 		WebElement submitButton = wait
@@ -68,8 +67,7 @@ public class Create_Plan extends BaseTest {
 
 		driver.manage().window().maximize();
 
-		driver.findElement(By.id(loc.getProperty("emailField"))).sendKeys("jibril4bi@gmail.com");
-		driver.findElement(By.id(loc.getProperty("passwordField"))).sendKeys("Eurydice007$$");
+		enterCredentials();
 
 		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(50));
 		WebElement submitButton = wait
