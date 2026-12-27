@@ -55,6 +55,12 @@ The application URL and test credentials are intentionally provided through envi
 
 [View the Playwright project](./playwright-admin-portal)
 
+### Login API Performance Testing
+
+A k6 performance-testing project for an API login flow, with configurable test credentials, response checks, thresholds, and Grafana Cloud support.
+
+[View the k6 project](./k6-login-load-testing)
+
 ## 🛠️ QA & Automation Skills
 
 ### Test Automation
