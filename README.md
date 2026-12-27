@@ -1,142 +1,149 @@
-# Jibril Adekunle — QA Automation Engineer
+# Jibril Adekunle | Senior QA Automation Engineer
 
-> Software Quality Assurance • Test Automation • API Testing • Performance Testing • CI/CD
+**Software Quality Assurance · Test Automation · Web & API Testing · Performance Testing**
 
-Welcome to my QA Automation portfolio. This repository contains practical testing and automation work demonstrating my approach to building reliable, maintainable and scalable test solutions.
+I am a Senior QA Engineer with **7+ years of experience** helping teams deliver reliable software through thoughtful testing, practical automation, and continuous quality improvement. My experience spans functional and regression testing, web automation, API testing, and performance testing.
 
-## 🧪 Featured Project
+I build maintainable automated tests, investigate defects, validate critical user journeys, and work closely with development and product teams throughout the software delivery lifecycle.
 
-### Risevest Web Application Automation
+---
 
-A Selenium WebDriver automation project built with Java, Maven and TestNG. The suite contains **9 automated functional test cases** and uses a TestNG suite for centralized execution and reporting.
+## Featured Projects
 
-**Technology stack**
+### 1. Risevest — Selenium Web Automation
 
-- Java
-- Selenium WebDriver
-- TestNG
-- Maven
-- WebDriverManager
-- ReportNG
-- Apache POI
-- Log4j
+A Java-based Selenium WebDriver project using TestNG and Maven to automate key workflows in a web application.
 
-**Testing focus**
+**Technology:** Java, Selenium WebDriver, TestNG, Maven, WebDriverManager, ReportNG
 
-- Functional UI automation
-- Regression testing
-- Login validation and negative scenarios
-- Wallet and plan workflows
-- Externalized locators and configuration
-- Test suite management and reporting
+**Coverage includes:**
+- Login and negative login validation
+- Investment plan creation, including empty-field validation
+- Viewing investment plans
+- Wallet navigation and balance visibility controls
+- Reusable test setup and externalized locator/configuration management
+- TestNG suite execution and reporting
 
-[View the Selenium project](./selenium-java-risevest)
+[Explore the Selenium project](./selenium-java-risevest)
 
-### Admin Portal End-to-End Automation
+### 2. Admin Portal — Playwright End-to-End Automation
 
-A Playwright JavaScript project covering authentication and team-member invitation workflows. It uses a page-object pattern, environment-based configuration, and sequential execution to keep tests isolated when they share a test account.
+A JavaScript and Playwright project using the Page Object Model (POM) to automate authentication and team-member management workflows.
 
-**Technology stack**
+**Technology:** JavaScript, Playwright Test, Page Object Model, Google Chrome
 
-- JavaScript
-- Playwright Test
-- Page Object Model
-- Google Chrome
-
-**Testing focus**
-
+**Coverage includes:**
 - Successful and unsuccessful login scenarios
 - Required-field and invalid-input validation
-- Team-member invitations and role assignment
-- Duplicate invitation handling
-- Retry configuration and test isolation
+- Team-member invitations with the Tenant Administrator role
+- Required first name, email, and role validation
+- Invalid email validation
+- Duplicate pending invitation handling
+- Reusable page objects and environment-based test configuration
+- Sequential execution and retry configuration
 
-The application URL and test credentials are intentionally provided through environment variables and are not stored in the repository.
+[Explore the Playwright project](./playwright-admin-portal)
 
-[View the Playwright project](./playwright-admin-portal)
+### 3. Login API — k6 Performance Testing
 
-### Login API Performance Testing
+A k6 project that evaluates the performance of an API login endpoint using configurable load, response checks, and performance thresholds. It also supports execution through Grafana Cloud k6.
 
-A k6 performance-testing project for an API login flow, with configurable test credentials, response checks, thresholds, and Grafana Cloud support.
+**Technology:** k6, JavaScript, Grafana Cloud
 
-[View the k6 project](./k6-login-load-testing)
+**Testing focus:**
+- Constant-arrival-rate load scenario
+- Configurable test environment and credentials
+- HTTP response and response-time checks
+- Failure-rate and latency thresholds
+- Local and Grafana Cloud execution
 
-## 🛠️ QA & Automation Skills
+[Explore the k6 project](./k6-login-load-testing)
+
+---
+
+## Technical Skills
 
 ### Test Automation
-
 - Selenium WebDriver
 - Playwright
 - Cypress
 - Appium
+- Page Object Model (POM)
+- TestNG
 
 ### API & Backend Testing
-
-- Postman
-- Newman
 - Supertest
+- Postman
 - REST API testing
+- API test design and validation
 
 ### Performance Testing
-
-- Apache JMeter
 - k6
+- Apache JMeter
+- Grafana Cloud k6
 
-### Languages & Frameworks
-
+### Programming & Build Tools
 - Java
 - JavaScript
 - TypeScript
 - SQL
-- TestNG
-- Jest
+- Maven
+- npm
 
-### CI/CD & Engineering Tools
-
+### CI/CD & Collaboration
 - Jenkins
 - Bitbucket Pipelines
+- Git and GitHub
 - Docker
-- Git
-- Maven
+- Agile/Scrum
 
-## 🔍 Testing Experience
+### QA & Testing Practices
+- Functional and regression testing
+- End-to-end and integration testing
+- Web and mobile application testing
+- Test planning and test case design
+- Defect reporting, tracking, and verification
+- Exploratory and risk-based testing
+- Cross-browser testing
+- Performance and reliability testing
 
-- Functional Testing
-- Regression Testing
-- Integration Testing
-- End-to-End Testing
-- API Testing
-- UI Automation
-- Performance Testing
-- Mobile Testing
-- Database Testing
-- User Acceptance Testing
-- CI/CD test automation
+---
 
-## 📈 Automation Approach
+## How I Approach Quality Engineering
 
-My approach to QA automation focuses on:
+My approach is centred on finding meaningful risks early and building confidence in every release.
 
-1. Identifying high-value and repeatable scenarios for automation.
-2. Building maintainable and reusable test components.
-3. Keeping test data, locators and test logic organized.
-4. Validating both positive and negative scenarios.
-5. Running automated suites through CI/CD pipelines.
-6. Producing clear test results that help teams identify regression risks quickly.
+1. Understand requirements, acceptance criteria, and business workflows.
+2. Identify critical paths, edge cases, and potential failure points.
+3. Design clear, reusable, and maintainable test cases.
+4. Automate stable, repeatable scenarios where automation adds value.
+5. Validate positive, negative, boundary, and integration scenarios.
+6. Communicate defects with clear evidence and actionable reproduction steps.
+7. Use test results to support release decisions and continuous improvement.
 
-## 📂 Portfolio Roadmap
+---
 
-Additional projects will be added to demonstrate:
+## Repository Structure
 
-- API automation
-- Performance and load testing
-- CI/CD test execution
+```text
+jibril-adekunle-qa-portfolio/
+├── selenium-java-risevest/       # Selenium + Java + TestNG
+├── playwright-admin-portal/      # Playwright + JavaScript
+├── k6-login-load-testing/        # k6 API performance testing
+└── README.md
+```
 
-## 👨🏽‍💻 About Me
+Each project contains its own README with setup instructions, configuration details, and execution steps.
 
-I am a QA Automation Engineer focused on software quality, test automation and engineering practices that help teams release reliable products with confidence.
+---
 
-## 📫 Connect
+## About Me
 
-- **GitHub:** [neezymaine](https://github.com/neezymaine)
-- **Email:** (jibril4bi@gmail.com)
+I am passionate about improving software quality through a balance of strong manual testing fundamentals, effective automation, and clear collaboration. I enjoy working on complex workflows, improving test coverage, and helping teams release dependable products.
+
+I am open to opportunities and collaborations in **QA Engineering, Test Automation, and Software Quality Engineering**.
+
+## Contact
+
+- **GitHub:** [@neezymaine](https://github.com/neezymaine)
+- **Email:** [jibril4bi@gmail.com](mailto:jibril4bi@gmail.com)
