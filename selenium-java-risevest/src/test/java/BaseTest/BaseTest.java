@@ -6,6 +6,7 @@ import java.util.HashMap;
 import java.util.Map;
 import java.util.Properties;
 
+import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
@@ -20,6 +21,24 @@ public class BaseTest {
     protected WebDriver driver;
     protected Properties prop = new Properties();
     protected Properties loc = new Properties();
+
+    /**
+     * Enters credentials supplied through the TEST_EMAIL and TEST_PASSWORD
+     * environment variables. Never store real credentials in test source.
+     */
+    protected void enterCredentials() {
+        String email = System.getenv("TEST_EMAIL");
+        String password = System.getenv("TEST_PASSWORD");
+
+        if (email == null || email.isBlank() || password == null || password.isBlank()) {
+            throw new IllegalStateException(
+                "Set TEST_EMAIL and TEST_PASSWORD environment variables before running authenticated tests."
+            );
+        }
+
+        driver.findElement(By.id(loc.getProperty("emailField"))).sendKeys(email);
+        driver.findElement(By.id(loc.getProperty("passwordField"))).sendKeys(password);
+    }
 
     @BeforeMethod
     public void setup() throws IOException {
